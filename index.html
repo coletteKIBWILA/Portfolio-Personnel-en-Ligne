@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio Colette</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- 🟦 Barre de navigation -->
+  <header id="accueil">
+    <div class="nav-top">
+      <h1>KIBWILA <span class="turquoise">Colette</span></h1>
+      <nav>
+        <input type="button" value="Accueil" onclick="scrollToSection('accueil')" />
+        <input type="button" value="À propos" onclick="scrollToSection('apropos')" />
+        <input type="button" value="Projets" onclick="scrollToSection('projets')" />
+        <input type="button" value="Compétences" onclick="scrollToSection('competences')" />
+        <input type="button" value="Contact" onclick="scrollToSection('contact')" />
+      </nav>
+    </div>
+
+    <div class="accueil-content">
+      <div class="accueil-left">
+        <p>Je suis <span class="turquoise">Colette</span>, Développeur en devenir passionné par le web et le design!</p>
+        <input type="button" value="Voir mes projets" onclick="alert('Je servirai mon Dieu toute ma vie')" />
+      </div>
+      <div class="accueil-right">
+        <!-- Image illustrative à insérer ici -->
+        <img src="image-accueil.jpg" alt="Illustration accueil" />
+        <!-- Ajoute ici les éléments visuels décrits -->
+      </div>
+    </div>
+  </header>
+
+  <!-- 🟨 À propos -->
+  <section id="apropos">
+    <h2 class="turquoise">À propos</h2>
+    <div class="apropos-content">
+      <div class="apropos-left">
+        <p>
+          Je m'appelle <span class="turquoise">KIBWILA</span>, passionné par la création de site web moderne et interactifs.<br />
+          Je suis actuellement étudiante en <span class="turquoise">développement web</span>, et je cherche à améliorer mes compétences en JavaScript, HTML et CSS.<br />
+          J'adore transformer mes idées en projets concrets et expérimenter avec les nouvelles technologies.
+        </p>
+        <input type="button" value="Télécharger mon CV" onclick="alert('Bienvenue dans notre site.')" />
+      </div>
+      <div class="apropos-right">
+        <img src="photodecolette.jpg" alt="photodeColette">
+      </div>
+    </div>
+  </section>
+
+  <!-- 🟩 Mes Projets -->
+  <section id="projets">
+    <h2 class="turquoise">Mes Projets</h2>
+    <div class="projets-container">
+      <div class="projet-card">
+        <p>Un mini-jeu interactif en JavaScript qui utilise des événements DOM</p>
+        <p>#html, #css, #js</p>
+        <input type="button" value="voir" onclick="alert('L\'éternel est mon berger je ne manquerai de rien')" />
+      </div>
+      <div class="projet-card">
+        <p>Portfolio responsive avec animations CSS</p>
+        <p>#html, #css, #js</p>
+        <input type="button" value="voir" onclick="alert('L\'éternel est mon berger je ne manquerai de rien')" />
+      </div>
+      <div class="projet-card">
+        <p>Application météo avec API JavaScript</p>
+        <p>#html, #css, #js</p>
+        <input type="button" value="voir" onclick="alert('L\'éternel est mon berger je ne manquerai de rien')" />
+      </div>
+    </div>
+  </section>
+
+  <!-- 🟫 Mes Compétences -->
+  <section id="competences">
+    <h2 class="ebene">Mes Compétences</h2>
+    <div class="skills-container">
+      <div class="tableau">
+        <h3 class="ebene">Soft Skills</h3>
+        <p>Gestion de projet</p><div class="loading loading-75"></div>
+        <p>Résolution de problème</p><div class="loading loading-70"></div>
+        <p>Adaptabilité</p><div class="loading loading-90"></div>
+      </div>
+      <div class="tableau">
+        <h3 class="ebene">Hard Skills</h3>
+        <p>HTML</p><div class="loading loading-98"></div>
+        <p>CSS</p><div class="loading loading-70"></div>
+        <p>JavaScript</p><div class="loading loading-80"></div>
+        <p>VS Code</p><div class="loading loading-99"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🟥 Formulaire de contact -->
+  <section id="contact">
+    <div class="formulaire">
+      <p>
+        <span class="blanc">Vous avez un</span> <span class="aiguemarine">projet en tête ?</span><br />
+        <span class="blanc petit">N'hésitez pas à me</span> <span class="aiguemarine">contacter</span>
+      </p>
+      <form onsubmit="envoyerMessage(event)">
+        <div class="ligne">
+          <div>
+            <label for="prenom">votre prénom</label>
+            <input type="text" id="prenom" value="john" />
+          </div>
+          <div>
+            <label for="nom">votre nom</label>
+            <input type="text" id="nom" value="Ramaiza" />
+          </div>
+        </div>
+        <label for="sujet">votre sujet</label>
+        <input type="text" id="sujet" value="Développement d'un site vitrine" />
+        <textarea placeholder="Écrivez votre message"></textarea>
+        <button type="submit">Envoyer</button>
+      </form>
+    </div>
+    <div class="footer">
+      <div class="footer-left">
+        <span class="ebene">Designed by</span> <span class="aiguemarine">Colette</span> <span class="ebene">with HTML CSS JS</span>
+      </div>
+      <div class="footer-right">
+        <span class="ebene">Tous droits réservés - 2025</span>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

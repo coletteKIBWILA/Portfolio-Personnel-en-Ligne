@@ -1,0 +1,94 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background-color: #FAFAFA; /* Albâtre */
+}
+
+.turquoise { color: turquoise; }
+.aiguemarine { color: aquamarine; }
+.blanc { color: white; }
+.ebene { color: #333; }
+.petit { font-size: 0.8em; }
+
+input[type="button"], button {
+  background-color: aquamarine;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
+
+input[type="button"]:focus {
+  background-color: turquoise;
+}
+
+header, section {
+  padding: 20px;
+}
+
+.nav-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.accueil-content {
+  display: flex;
+  justify-content: space-between;
+}
+
+.apropos-content {
+  display: flex;
+  justify-content: space-between;
+  background-color: #ccc; /* Gris */
+  border-bottom: 2px solid black;
+}
+
+#competences {
+  background-color: #C2B280; /* Argile */
+  text-align: center;
+}
+
+.skills-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.tableau {
+  background-color: #FAFAFA;
+  padding: 10px;
+  width: 200px;
+}
+
+.loading {
+  height: 10px;
+  background-color: aquamarine;
+  margin-bottom: 10px;
+}
+
+.loading-75 { width: 75%; }
+.loading-70 { width: 70%; }
+.loading-90 { width: 90%; }
+.loading-98 { width: 98%; }
+.loading-80 { width: 80%; }
+.loading-99 { width: 99%; }
+
+#projets {
+  background-color: #FAFAFA;
+  text-align: center;
+}
+
+.projets-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.projet-card {
+  background-color: #C2B280;
+  padding: 10px;
+  width: 250px;
+}
+
+#contact
